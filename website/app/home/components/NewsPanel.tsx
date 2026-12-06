@@ -7,6 +7,7 @@ interface NewsArticle {
   title: string;
   description: string;
   image_url: string;
+  link: string;
 }
 
 export default function NewsPanel() {
