@@ -12,12 +12,7 @@
     "qs": "^6.7.0",
     "@onesignal/node-onesignal": "^2.0.1-beta2"
   },
-  "devDependencies": {
-    "eslint": "^6.8.0",
-    "eslint-plugin-promise": "^4.2.1"
-  },
   "scripts": {
-    "lint": "./node_modules/.bin/eslint --max-warnings=0 .",
     "serve": "firebase -P agriinovate-u39znz emulators:start --only functions",
     "shell": "firebase -P agriinovate-u39znz functions:shell",
     "start": "npm run shell",
